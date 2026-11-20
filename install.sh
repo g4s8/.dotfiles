@@ -32,7 +32,8 @@ install_linux() {
                 neovim \
                 ncurses \
                 curl \
-                git
+                git \
+                tmux
             ;;
         amzn)
             echo "> Detected Amazon Linux"
@@ -98,6 +99,9 @@ if [ -f $HOME/.bash_profile ]; then
 fi
 cp -v .bash_profile $HOME/
 
+
+# install tmux
+cp -v .tmux.conf $HOME/
 
 # install nvim
 echo "> nvim > Installing nvim configuration"
