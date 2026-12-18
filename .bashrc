@@ -1,5 +1,10 @@
 __bashrc_start="$EPOCHREALTIME"
 
+if [[ -n ${CODEX_VERSION:-} ]]; then
+  unalias -a
+  return 0
+fi
+
 if [[ -f /etc/bashrc ]]; then
   source /etc/bashrc
 fi
